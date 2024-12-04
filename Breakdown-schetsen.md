@@ -1,4 +1,4 @@
-## Breakdown schetsen
+## Layout schetsen
 Om een beter beeld te krijgen van hoe ik de layouts wil vormgeven, heb ik schetsen gemaakt van alle ontwerpen.
 
 ### Basic Layout
